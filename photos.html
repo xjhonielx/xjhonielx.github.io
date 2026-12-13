@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <link rel="stylesheet" href="assets/site.css">
+  <title>photos | jhoniel.com</title>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="jhoniel.com home"><img src="assets/whitelogo.png" alt="jhoniel.com"></a>
+    <div class="nav-frame">
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">home</a><a href="videos.html">videos</a><a href="photos.html" aria-current="page">photos</a><a href="blog.html">blog</a><a href="about.html">about</a><a href="help.html">help</a>
+      </nav>
+      <form class="site-search" action="search.html" method="get" role="search">
+        <label class="visually-hidden" for="site-query">Search the site</label>
+        <input id="site-query" name="q" type="search" placeholder="search"><button type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+  <main class="page-shell photos-page">
+    <h1>photos</h1>
+    <p>just pictures i found cool</p>
+    <section class="photo-swivel" aria-label="Photo swivel gallery">
+      <div class="swivel-stage" tabindex="0" role="region" aria-label="Photo carousel. Use the arrow keys to turn through the photos.">
+        <figure class="photo-card" data-index="0"><img src="https://site-p8z7krhz.wsecdn2.websitecdn.com/uploads/d6791078811446d58ff7947cc5649451.jpg?v=261012050700" alt="Sunlight through a window"></figure>
+        <figure class="photo-card" data-index="1"><img src="https://site-p8z7krhz.wsecdn2.websitecdn.com/uploads/271f925bbf6b4ce0b41ee25e26b3b486.jpg?v=261012050700" alt="Maria Zardoya performing on stage"><figcaption>maria zardoya</figcaption></figure>
+        <figure class="photo-card" data-index="2"><img src="https://site-p8z7krhz.wsecdn2.websitecdn.com/uploads/df6ae08478e74a6499cf256aef805a5b.jpg?v=261012050700" alt="A sandy path through the dunes to Wrightsville Beach"><figcaption>wrightsville beach</figcaption></figure>
+        <figure class="photo-card" data-index="3"><img src="https://site-p8z7krhz.wsecdn2.websitecdn.com/uploads/addb7381bf824e9d9070b8a202963e19.png?v=261012050700" alt="Fireworks at night"></figure>
+        <figure class="photo-card" data-index="4"><img src="https://site-p8z7krhz.wsecdn2.websitecdn.com/uploads/ee4043363c6d4762a2f87f3ba1b7ad79.png?v=261012050700" alt="Sunset behind trees"></figure>
+        <figure class="photo-card" data-index="5"><img src="https://site-p8z7krhz.wsecdn2.websitecdn.com/uploads/c3cea7cc43ee4644a474a25baa12b379.png?v=261012050700" alt="Parking garage at night"></figure>
+        <figure class="photo-card" data-index="6"><img src="https://site-p8z7krhz.wsecdn2.websitecdn.com/uploads/f739c9d243734e708f4105d48c5f2ed8.png?v=261012050700" alt="Jhoniel’s car at night"><figcaption>my car so sexc</figcaption></figure>
+        <figure class="photo-card" data-index="7"><img src="https://site-p8z7krhz.wsecdn2.websitecdn.com/uploads/a7cdd59d50b84b31bd60607612c876f2.jpg?v=261012050700" alt="Olivia Rodrigo performing on a screen"><figcaption>olivia rodrigo</figcaption></figure>
+      </div>
+      <div class="swivel-controls" aria-label="Photo controls">
+        <button type="button" class="swivel-prev" aria-label="Previous photo">‹</button>
+        <span class="swivel-count" aria-live="polite">1 / 8</span>
+        <button type="button" class="swivel-next" aria-label="Next photo">›</button>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <span class="footer-name">jhoniel</span>
+    <nav class="social-links" aria-label="Social media">
+      <a href="https://www.youtube.com/@xjhoniel" target="_blank" rel="noopener noreferrer" aria-label="YouTube, @xjhoniel" title="YouTube">
+        <img src="assets/social/youtube.svg" alt="">
+      </a>
+      <a href="https://www.tiktok.com/@xjhoniel" target="_blank" rel="noopener noreferrer" aria-label="TikTok, @xjhoniel" title="TikTok">
+        <img src="assets/social/tiktok.svg" alt="">
+      </a>
+      <a href="https://www.instagram.com/xjhoniel/" target="_blank" rel="noopener noreferrer" aria-label="Instagram, @xjhoniel" title="Instagram">
+        <img src="assets/social/instagram.svg" alt="">
+      </a>
+      <a href="https://www.pinterest.com/xjhoniel/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest, @xjhoniel" title="Pinterest">
+        <img src="assets/social/pinterest.svg" alt="">
+      </a>
+      <a href="https://open.spotify.com/playlist/1AIp2r2IdsarCT3TJi8Hwj?si=56919b1dff3d4175" target="_blank" rel="noopener noreferrer" aria-label="Spotify playlist" title="Spotify">
+        <img src="assets/social/spotify.svg" alt="">
+      </a>
+      <a href="https://www.twitch.tv/xjhoniel" target="_blank" rel="noopener noreferrer" aria-label="Twitch, @xjhoniel" title="Twitch">
+        <img src="assets/social/twitch.svg" alt="">
+      </a>
+      <a href="https://kick.com/jh-oniel" target="_blank" rel="noopener noreferrer" aria-label="Kick, @jh_oniel" title="Kick">
+        <img src="assets/social/kick.svg" alt="">
+      </a>
+    </nav>
+  </footer>
+  <script>
+    const stage = document.querySelector('.swivel-stage');
+    const cards = [...stage.querySelectorAll('.photo-card')];
+    const count = document.querySelector('.swivel-count');
+    let current = 0;
+    function showPhoto(index) {
+      current = (index + cards.length) % cards.length;
+      const half = Math.floor(cards.length / 2);
+      const mobile = matchMedia('(max-width: 700px)').matches;
+      cards.forEach((card, i) => {
+        let offset = (i - current + cards.length + half) % cards.length - half;
+        const distance = Math.abs(offset);
+        card.dataset.distance = distance;
+        card.style.setProperty('--shift', `${offset * (mobile ? 28 : 56)}%`);
+        card.style.setProperty('--depth', `${-distance * 105}px`);
+        card.style.setProperty('--turn', `${offset * -27}deg`);
+        card.style.setProperty('--scale', `${1 - distance * .12}`);
+        card.style.opacity = distance > 2 ? '0' : String(1 - distance * .12);
+        card.style.pointerEvents = distance > 2 ? 'none' : 'auto';
+        card.style.zIndex = String(cards.length - distance);
+        card.setAttribute('aria-hidden', distance > 2 ? 'true' : 'false');
+        card.classList.toggle('is-current', distance === 0);
+      });
+      count.textContent = `${current + 1} / ${cards.length}`;
+    }
+    document.querySelector('.swivel-prev').addEventListener('click', () => showPhoto(current - 1));
+    document.querySelector('.swivel-next').addEventListener('click', () => showPhoto(current + 1));
+    cards.forEach((card, i) => card.addEventListener('click', () => showPhoto(i)));
+    stage.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft') { event.preventDefault(); showPhoto(current - 1); }
+      if (event.key === 'ArrowRight') { event.preventDefault(); showPhoto(current + 1); }
+    });
+    window.addEventListener('resize', () => showPhoto(current));
+    showPhoto(0);
+  </script>
+</body>
+</html>
