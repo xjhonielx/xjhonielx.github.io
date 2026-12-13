@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Jhoniel's little space on the internet.">
+  <link rel="stylesheet" href="assets/site.css">
+  <title>jhoniel.com — home</title>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="jhoniel.com home">
+      <img src="assets/whitelogo.png" alt="jhoniel.com">
+    </a>
+    <div class="nav-frame">
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">home</a>
+        <a href="videos.html">videos</a>
+        <a href="photos.html">photos</a>
+        <a href="blog.html">blog</a>
+        <a href="about.html">about</a>
+        <a href="help.html">help</a>
+      </nav>
+      <form class="site-search" action="search.html" method="get" role="search">
+        <label class="visually-hidden" for="site-query">Search the site</label>
+        <input id="site-query" name="q" type="search" placeholder="search" autocomplete="off">
+        <button type="submit">Search</button>
+      </form>
+    </div>
+  </header>
+
+  <main class="home-layout">
+    <div class="left-rail">
+      <section class="panel updates-panel" aria-labelledby="updates-heading">
+        <h2 class="panel-title visually-hidden" id="updates-heading">updates</h2>
+        <div class="panel-body">
+          <ul class="updates-list">
+            <!-- Add newest updates at the top. Example:
+            <li><time datetime="2026-12-12">December 12, 2026</time><a href="photos.html">added a few new photos ✦</a></li>
+            -->
+            <li>nothing posted yet — check back soon ✦</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="panel playlist-panel" aria-labelledby="playlist-heading">
+        <h2 class="panel-title visually-hidden" id="playlist-heading">playlist</h2>
+        <div class="panel-body">
+          <iframe class="spotify-player" title="Jhoniel's Spotify playlist"
+            src="https://open.spotify.com/embed/playlist/1AIp2r2IdsarCT3TJi8Hwj?utm_source=generator&amp;theme=0&amp;si=fa5e00c1ec174d27"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"></iframe>
+        </div>
+      </section>
+    </div>
+
+    <section class="panel welcome-panel" aria-labelledby="welcome-heading">
+      <h1 class="panel-title visually-hidden" id="welcome-heading">welcome</h1>
+      <div class="welcome-content">
+        <p class="greeting"><strong>hi! welcome to jhoniel.com !</strong></p>
+        <p>this is just my little space on the internet to do whatever i want, and share whatever i want. and i'd love for you to be a part of it. take a look around, get comfortable, and stay updated!!</p>
+
+        <article class="latest" aria-labelledby="latest-heading">
+          <span class="eyebrow">newest thing</span>
+          <h3 id="latest-heading">my latest post will go here</h3>
+          <p>when i share a new video, blog, photo, or post, i'll feature it here.</p>
+          <span class="eyebrow">check back soon ♡</span>
+          <!-- When you have a first post, replace the title and paragraph with:
+          <a class="latest-link" href="your-post.html">check it out →</a>
+          -->
+        </article>
+
+        <p>thank you for checking me out! leave a little note if you'd like &lt;3</p>
+      </div>
+    </section>
+
+    <section class="panel guestbook-panel" aria-labelledby="guestbook-heading">
+      <h2 class="panel-title visually-hidden" id="guestbook-heading">comments</h2>
+      <div class="note-list" aria-live="polite" aria-label="Recent guestbook notes">
+        <p class="note-placeholder">guestbook submissions will open when i connect a form service ♡</p>
+      </div>
+      <form class="guestbook-form" aria-describedby="guestbook-status">
+        <label>Your name <input name="name" maxlength="40" autocomplete="name" disabled></label>
+        <label>Your note <textarea name="message" maxlength="280" disabled></textarea></label>
+        <button type="button" disabled>guestbook setup in progress ♡</button>
+      </form>
+      <p class="guestbook-status visually-hidden" id="guestbook-status">Guestbook submissions will be enabled after connecting a form service compatible with the site host.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="footer-name">jhoniel</span>
+    <nav class="social-links" aria-label="Social media">
+      <a href="https://www.youtube.com/@xjhoniel" target="_blank" rel="noopener noreferrer" aria-label="YouTube, @xjhoniel" title="YouTube">
+        <img src="assets/social/youtube.svg" alt="">
+      </a>
+      <a href="https://www.tiktok.com/@xjhoniel" target="_blank" rel="noopener noreferrer" aria-label="TikTok, @xjhoniel" title="TikTok">
+        <img src="assets/social/tiktok.svg" alt="">
+      </a>
+      <a href="https://www.instagram.com/xjhoniel/" target="_blank" rel="noopener noreferrer" aria-label="Instagram, @xjhoniel" title="Instagram">
+        <img src="assets/social/instagram.svg" alt="">
+      </a>
+      <a href="https://www.pinterest.com/xjhoniel/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest, @xjhoniel" title="Pinterest">
+        <img src="assets/social/pinterest.svg" alt="">
+      </a>
+      <a href="https://open.spotify.com/playlist/1AIp2r2IdsarCT3TJi8Hwj?si=56919b1dff3d4175" target="_blank" rel="noopener noreferrer" aria-label="Spotify playlist" title="Spotify">
+        <img src="assets/social/spotify.svg" alt="">
+      </a>
+      <a href="https://www.twitch.tv/xjhoniel" target="_blank" rel="noopener noreferrer" aria-label="Twitch, @xjhoniel" title="Twitch">
+        <img src="assets/social/twitch.svg" alt="">
+      </a>
+      <a href="https://kick.com/jh-oniel" target="_blank" rel="noopener noreferrer" aria-label="Kick, @jh_oniel" title="Kick">
+        <img src="assets/social/kick.svg" alt="">
+      </a>
+    </nav>
+  </footer>
+</body>
+</html>
